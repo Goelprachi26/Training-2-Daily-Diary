@@ -1,4 +1,4 @@
-# Day 14: Bootstrap Website Project — Architecture, Homepage & Inner Pages
+# Day 13: Bootstrap Website Project — Architecture, Homepage & Inner Pages
 
 ### 🎯 Objective & Assigned Task
 Initiate and build the core pages of a multi-page responsive Bootstrap website project—including the global navigation header, hero carousel, About section, and Products/Services catalog with modals.
