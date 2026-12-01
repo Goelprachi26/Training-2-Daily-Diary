@@ -1,4 +1,4 @@
-# Day 20: Pen Tool Precision, Path Separation, Button Grouping & Text Textures
+# Day 19: Pen Tool Precision, Path Separation, Button Grouping & Text Textures
 
 ### 🎯 Objective & Assigned Task
 Master the Pen Tool for precise vector paths, learn how to separate objects after using the Pen Tool, design grouped UI buttons, and place images/textures inside text.
