@@ -1,4 +1,4 @@
-# Day 15: Bootstrap Website Project — Contact Page, Responsiveness Audit & Final Polish
+# Day 14: Bootstrap Website Project — Contact Page, Responsiveness Audit & Final Polish
 
 ### 🎯 Objective & Assigned Task
 Complete the Contact page of the Bootstrap website project, perform thorough mobile-to-desktop responsiveness testing across all pages, and finalize the web development module.
