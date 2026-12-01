@@ -1,4 +1,4 @@
-# Day 27: Introduction to Figma, Basics, Pen Tool, Text & Comments
+# Day 26: Introduction to Figma, Basics, Pen Tool, Text & Comments
 
 ### 🎯 Objective & Assigned Task
 Get started with Figma by learning its interface and core tools, practicing vector drawing with the Pen Tool, styling text, and using comments for design feedback.
