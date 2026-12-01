@@ -1,4 +1,4 @@
-# Day 13: Bootstrap Forms, Accordions, Nav Tabs & Utility Classes
+# Day 12: Bootstrap Forms, Accordions, Nav Tabs & Utility Classes
 
 ### 🎯 Objective & Assigned Task
 Build an interactive FAQ and customer inquiry interface using Bootstrap form controls, floating labels, input groups, accordions, tabs, and spacing/flex utility classes.
