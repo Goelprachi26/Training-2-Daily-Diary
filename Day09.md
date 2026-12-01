@@ -1,4 +1,4 @@
-# Day 10: HTML5 & CSS3 Mini-Project — Complete Multi-Section Static Website
+# Day 9: HTML5 & CSS3 Mini-Project — Complete Multi-Section Static Website
 
 ### 🎯 Objective & Assigned Task
 Synthesize all HTML5 and pure CSS3 skills learned over the first 10 days to design, code, and test a complete, responsive multi-section website project from scratch without any CSS frameworks.
